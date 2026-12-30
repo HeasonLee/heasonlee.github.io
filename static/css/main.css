@@ -114,6 +114,7 @@ section .main-body{
     padding-left: 0;
 }
 
+#publications-md li:has(> .publication-thumb),
 #publications-md li > p {
     display: grid;
     grid-template-columns: 11rem minmax(0, 1fr);
@@ -135,6 +136,7 @@ section .main-body{
 }
 
 @media screen and (max-width: 575px) {
+    #publications-md li:has(> .publication-thumb),
     #publications-md li > p {
         grid-template-columns: clamp(4.75rem, 27vw, 7rem) minmax(0, 1fr);
         gap: 0.7rem;
